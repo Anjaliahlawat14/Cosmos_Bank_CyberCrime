@@ -84,6 +84,4 @@ cosmos-bank-case/
 GitHub Actions runs markdown lint, `scripts/check_structure.py`, flake8,
 pytest and the full offline pipeline.
 
-## Authorship
 
-See [AUTHORSHIP.md](AUTHORSHIP.md); complete it before submission.
