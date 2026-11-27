@@ -1,0 +1,46 @@
+========================================================================
+data/emails/sample1_vendor_advisory_phish.eml
+  From: NovaPay Systems Support <security-advisory@novapay-support.example>
+  Subject:  URGENT: Switch security advisory - verify admin credentials within 24 hours
+  Auth: SPF=pass DKIM=none DMARC=fail
+  Hop 1: ['10.4.4.9'] ['private (RFC 1918) - origin hidden behind NAT']
+  Hop 2: ['203.0.113.77'] ['simulation (RFC 5737 documentation range)']
+  URL: hxxps://novapay-support[.]example/portal/login?ref=4471
+    [+10] DKIM none
+    [+20] DMARC fail
+    [+10] Return-Path domain (mailer-hub.example) differs from From domain (novapay-support.example)
+    [+15] Reply-To domain (mail-box.example) differs from From domain (novapay-support.example)
+    [+25] Sender domain shares brand keyword with novapay-systems.example
+    [+10] Brand name in display name but sender domain is not the brand's
+    [+10] Brand-like host not owned by brand: novapay-support[.]example
+    [+15] Urgency/pressure language: immediately, suspend, urgent, within 24 hours
+    [+15] Requests sensitive credentials (password/credentials/OTP)
+  RISK SCORE: 130  ->  MALICIOUS
+========================================================================
+data/emails/sample2_patch_macro_attachment.eml
+  From: NovaPay Systems Service Desk <ops@novapay-systerns.example>
+  Subject:  Patch instructions for ATM switch release - macro-enabled checklist attached
+  Auth: SPF=pass DKIM=pass DMARC=pass
+  Hop 1: ['203.0.113.45'] ['simulation (RFC 5737 documentation range)']
+  Hop 2: ['198.51.100.200'] ['simulation (RFC 5737 documentation range)']
+  ATTACHMENT: ATM_Switch_Patch_Checklist.docm sha256=dc1c0c1caceb7a87b14fc8419cb78ae57ebcd47dd32bac8366a0e8ed4f9c86fb
+    [+25] Lookalike of novapay-systems.example (edit distance 2)
+    [+10] Brand name in display name but sender domain is not the brand's
+    [+25] Macro-capable/executable attachment: ATM_Switch_Patch_Checklist.docm
+  RISK SCORE: 60  ->  MALICIOUS
+========================================================================
+data/emails/sample3_exact_domain_cio_spoof.eml
+  From: Chief Information Officer <cio@cosmosbank.example>
+  Subject: Quick request: install vendor remote support tool today
+  Auth: SPF=fail DKIM=none DMARC=fail
+  Hop 1: ['203.0.113.77'] ['simulation (RFC 5737 documentation range)']
+  URL: hxxps://novapay-support[.]example/remote/setup[.]msi
+    [+15] SPF fail
+    [+10] DKIM none
+    [+20] DMARC fail
+    [+10] Brand-like host not owned by brand: novapay-support[.]example
+    [+10] Urgency/pressure language: today, urgent
+    [+15] Requests sensitive credentials (password/credentials/OTP)
+    [+10] Asks target to install remote-access software
+    [info] Gateway delivered the message despite DMARC failure (domain policy is monitor-only)
+  RISK SCORE: 90  ->  MALICIOUS

@@ -1,0 +1,10 @@
+# Core scripts use only the Python standard library.
+# Optional (live DNS lookups):
+dnspython>=2.4
+# Development / CI:
+pytest>=7.0
+flake8>=6.0
+# Optional (figures, terminal captures, YARA rule validation):
+matplotlib>=3.7
+Pillow>=10.0
+yara-python>=4.3

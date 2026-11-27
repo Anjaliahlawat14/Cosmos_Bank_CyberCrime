@@ -1,0 +1,38 @@
+ATM CASH-OUT PROFILE: 14,849 transactions, INR 80.50 crore, 28 countries
+
+CC     TXNS  INR crore  ATMs
+CA    1,606      10.35    40
+HK    1,441       9.52    40
+ID      580       3.93    40
+SA      561       3.61    40
+MX      543       3.58    40
+PH      500       3.22    40
+RU      473       3.14    40
+FR      477       3.03    40
+AU      460       2.97    40
+DE      449       2.86    40
+... and 18 more countries (full list: --csv)
+
+RECONCILIATION WITH PUBLISHED FIGURES
+  Visa / overseas : 12,000 txns, INR 78.00 crore   published: 12,000 txns, INR 78.0 crore
+  RuPay / domestic: 2,849 txns, INR 2.50 crore   published: 2,849 txns, INR 2.5 crore
+  Total           : 14,849 txns   published: 14,849 txns / INR 805 million
+
+WITHDRAWALS PER HOUR (11 Aug 2018, IST)
+  15:00 2,356 ##################################
+  16:00 2,769 ########################################
+  17:00 2,694 #######################################
+  18:00 2,419 ###################################
+  19:00 2,209 ################################
+  20:00 1,582 #######################
+  21:00   820 ############
+
+CARD REUSE (overseas): 450 cloned cards, 26.7 withdrawals/card on average, max 44
+  450 cards were used in 3+ countries within the same 7-hour window (physically impossible for one holder)
+
+DOMESTIC CASH-OUT CITIES (match the reported arrest locations; cash-out cities themselves are not independently confirmed)
+  MUMBAI       751 txns  INR 0.66 crore
+  AJMER        750 txns  INR 0.66 crore
+  KOLHAPUR     682 txns  INR 0.60 crore
+  INDORE       666 txns  INR 0.58 crore
+  689 real customer cards cloned; 69% of withdrawals sit at INR 10,000 (a per-withdrawal cap assumed for the simulation)

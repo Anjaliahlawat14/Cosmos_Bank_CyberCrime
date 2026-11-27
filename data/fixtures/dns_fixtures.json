@@ -1,0 +1,36 @@
+{
+  "cosmosbank.example": {
+    "spf": "v=spf1 ip4:192.0.2.0/24 ~all",
+    "dmarc": "v=DMARC1; p=none",
+    "dkim": {}
+  },
+  "novapay-systems.example": {
+    "spf": "v=spf1 ip4:192.0.2.128/25 -all",
+    "dmarc": "v=DMARC1; p=reject; rua=mailto:d@novapay-systems.example",
+    "dkim": {
+      "s1": "v=DKIM1; k=rsa; p=EDxPgma9cllGzYbZX03hnxKapDpLNL0CrDPIhLj1ycBpNQUKesSbNxlN967orJju3w0PHpVYZ0AAuO0iTjaMGhZo7qg2VTPxrOSchL3gx44aul1n6qWCm/2CoaoLWkJUVNXzX/oNSNK/KK8QkcPh29Ok7lY/RhSGVkKkWuTeOHBQ1TVcugnml4u7y9Xj67Uq65dGQuFshj4NgKe/MdE8zxwS8w0PvCSSUryiT4/IA2FgfdjQtwtLgwBpNv/EP0aVCZ1lMlT0Ns2UmRs731yMoWnc2jNY8rG7WNPumA9S8ryfClpHA9sBdVyoRzbABrG31nCsMzaLm2HmThdwmCluuWcRDGxpfg6lc+A6YqsdANdySL4UIt5jEKR0jZZujUkyUubsoaSM"
+    }
+  },
+  "novapay-support.example": {
+    "spf": "v=spf1 ip4:203.0.113.77 ~all",
+    "dmarc": "v=DMARC1; p=none",
+    "dkim": {}
+  },
+  "novapay-systerns.example": {
+    "spf": "v=spf1 ip4:198.51.100.200 -all",
+    "dmarc": "v=DMARC1; p=quarantine; rua=mailto:r@novapay-systerns.example",
+    "dkim": {
+      "s1": "v=DKIM1; k=rsa; p=fOfxjUxLUGjeFM1nH8EjaoiZFI/3TFq6Oit8M7vbqpJhwBUJnO89mCY0S9+lj9Mgr0IfayxF2qx8BsKd+MC0tA0jdIybYmt7NkGrc1U/wfdnjtKRBuAOzh7Jv9XKSSarDIyt2kIpYx4qIMwBoMoud5q6XxNVw0fLoPN+Isp4pjxUr9elUihI0Uj0eSJ4mvby1OVRAJkpFygc+jhcakYkoYWw"
+    }
+  },
+  "mailer-hub.example": {
+    "spf": "v=spf1 ip4:203.0.113.0/24 ~all",
+    "dmarc": null,
+    "dkim": {}
+  },
+  "update-novapay.example": {
+    "spf": null,
+    "dmarc": null,
+    "dkim": {}
+  }
+}

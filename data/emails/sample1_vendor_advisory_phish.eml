@@ -1,0 +1,33 @@
+Return-Path: <bounce@mailer-hub.example>
+Received: from relay2.mailer-hub.example (unknown [203.0.113.77]) by
+ mx.cosmosbank.example (Postfix) with ESMTP id 3B7A19C2 for
+ <it-admin@cosmosbank.example>; Tue, 12 Jun 2018 10:14:05 +0530
+Received: from [10.4.4.9] (helo=localhost) by relay2.mailer-hub.example with
+ SMTP; Tue, 12 Jun 2018 10:14:02 +0530
+Authentication-Results: mx.cosmosbank.example; spf=pass
+ smtp.mailfrom=mailer-hub.example; dkim=none; dmarc=fail (p=none)
+ header.from=novapay-support.example
+From: "NovaPay Systems Support" <security-advisory@novapay-support.example>
+To: it-admin@cosmosbank.example
+Reply-To: advisory.desk77@mail-box.example
+Subject:
+ URGENT: Switch security advisory - verify admin credentials within 24 hours
+Message-ID: <20180612101401.88AF@mailer-hub.example>
+X-Mailer: PHPMailer 5.2.1
+Date: Tue, 12 Jun 2018 10:13:56 +0530
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear Switch Administrator,
+
+A critical vulnerability affects your NovaPay Systems payment switch release.
+You must verify your administrator credentials immediately to receive the pat=
+ch,
+otherwise your switch licence will be suspended.
+
+Support portal: https://novapay-support.example/portal/login?ref=3D4471
+
+Please sign in with your switch administrator username and password.
+
+NovaPay Systems Security Team

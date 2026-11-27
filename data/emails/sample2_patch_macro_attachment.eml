@@ -1,0 +1,43 @@
+Return-Path: <ops@novapay-systerns.example>
+Received: from smtp.novapay-systerns.example (smtp.novapay-systerns.example
+ [198.51.100.200]) by mx.cosmosbank.example (Postfix) with ESMTPS id 9C44D1E0
+ for <switch-ops@cosmosbank.example>; Fri, 15 Jun 2018 12:14:05 +0530
+Received: from webmail.compromised-shop.example
+ (webmail.compromised-shop.example [203.0.113.45]) by
+ smtp.novapay-systerns.example with ESMTPSA; Fri, 15 Jun 2018 12:14:02 +0530
+Authentication-Results: mx.cosmosbank.example; spf=pass
+ smtp.mailfrom=novapay-systerns.example; dkim=pass
+ header.d=novapay-systerns.example header.s=s1; dmarc=pass (p=quarantine)
+ header.from=novapay-systerns.example
+From: "NovaPay Systems Service Desk" <ops@novapay-systerns.example>
+To: switch-ops@cosmosbank.example
+Subject:
+ Patch instructions for ATM switch release - macro-enabled checklist attached
+Message-ID: <5521.17.8812@novapay-systerns.example>
+X-Mailer: Microsoft Outlook 16.0
+Date: Fri, 15 Jun 2018 12:13:56 +0530
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2858834406717419444=="
+
+--===============2858834406717419444==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello Switch Operations,
+
+Please open the attached checklist and click "Enable Content" so the
+protected deployment form can display the patch steps for your release.
+
+Regards,
+NovaPay Service Desk
+
+--===============2858834406717419444==
+Content-Type: application/vnd.ms-word.document.macroEnabled.12
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="ATM_Switch_Patch_Checklist.docm"
+MIME-Version: 1.0
+
+U0lNVUxBVEVELURPQ00tUExBQ0VIT0xERVI6IG5vIG1hY3JvLCBubyBwYXlsb2FkLiBUcmFpbmlu
+ZyBhcnRlZmFjdCBvbmx5Lgo=
+
+--===============2858834406717419444==--

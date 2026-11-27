@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  markdown-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: DavidAnson/markdownlint-cli2-action@v16
+        with:
+          globs: |
+            **/*.md
+            !node_modules
+
+  directory-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify required repository structure
+        run: python scripts/check_structure.py
+
+  python-quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest flake8
+      - name: Lint (errors and unused imports only)
+        run: flake8 --select=E9,F --max-line-length 250 src scripts tests
+      - name: Unit tests
+        run: python -m pytest -q tests
+      - name: Pipeline runs end-to-end offline
+        run: |
+          pip install matplotlib Pillow
+          bash scripts/run_all.sh

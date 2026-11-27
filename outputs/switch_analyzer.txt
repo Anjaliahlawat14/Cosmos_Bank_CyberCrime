@@ -1,0 +1,12 @@
+SHADOW-SWITCH DETECTION (simulated data)
+
+Switch messages analysed : 16,608 (16,592 approvals)
+R1 orphan approvals      : 14,849 approved with NO issuer-host record = INR 80.50 crore
+   window                : 2018-08-11T15:00:07+05:30  ->  2018-08-11T21:59:09+05:30
+R2 reply latency         : legit median 1655 ms vs orphan median 54 ms (14,849 of 14,849 sub-400 ms replies are orphans)
+R3 never-issued cards    : 450 distinct PANs, 12,000 approvals, INR 78.00 crore
+R4 balance overrun       : 66 approvals above available balance, INR 0.06 crore
+R5 velocity              : baseline 27.5/hour vs attack 35.4/minute
+
+Alarm '>= 10 orphan approvals within 5 min' would have fired 24 s after the first orphan approval
+(public reports say the bank noticed repeated transactions after roughly two hours)

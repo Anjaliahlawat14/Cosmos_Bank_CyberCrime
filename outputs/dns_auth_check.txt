@@ -1,0 +1,30 @@
+
+== cosmosbank.example   posture score 25/100
+  SPF  : v=spf1 ip4:192.0.2.0/24 ~all
+  DMARC: v=DMARC1; p=none
+  DKIM : None
+   - SPF ends in ~all (softfail): spoofed mail is often still delivered
+   - DMARC p=none is monitor-only: no spoofing protection
+   - DMARC has no rua= reporting address
+   - No DKIM key found for tested selector(s)
+
+== novapay-systems.example   posture score 100/100
+  SPF  : v=spf1 ip4:192.0.2.128/25 -all
+  DMARC: v=DMARC1; p=reject; rua=mailto:d@novapay-systems.example
+  DKIM : ['s1']
+   - DKIM selector s1: ~2352-bit key
+
+== novapay-support.example   posture score 25/100
+  SPF  : v=spf1 ip4:203.0.113.77 ~all
+  DMARC: v=DMARC1; p=none
+  DKIM : None
+   - SPF ends in ~all (softfail): spoofed mail is often still delivered
+   - DMARC p=none is monitor-only: no spoofing protection
+   - DMARC has no rua= reporting address
+   - No DKIM key found for tested selector(s)
+
+== novapay-systerns.example   posture score 75/100
+  SPF  : v=spf1 ip4:198.51.100.200 -all
+  DMARC: v=DMARC1; p=quarantine; rua=mailto:r@novapay-systerns.example
+  DKIM : ['s1']
+   - DKIM selector s1: ~1296-bit key (weak, <2048)

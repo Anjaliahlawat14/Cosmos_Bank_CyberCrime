@@ -1,0 +1,23 @@
+{
+  "messages": 16608,
+  "approvals": 16592,
+  "orphan_approvals": 14849,
+  "orphan_inr": 805000000,
+  "first_orphan": "2018-08-11T15:00:07+05:30",
+  "last_orphan": "2018-08-11T21:59:09+05:30",
+  "legit_median_latency_ms": 1655,
+  "orphan_median_latency_ms": 54,
+  "fast_replies": 14849,
+  "fast_replies_also_orphan": 14849,
+  "unknown_card_approvals": 12000,
+  "unknown_card_inr": 780000000,
+  "unknown_cards_distinct": 450,
+  "balance_overrun_approvals": 66,
+  "balance_overrun_inr": 627100,
+  "alarm_fires_at": "2018-08-11T15:00:31+05:30",
+  "alarm_delay_s": 24,
+  "alarm_rule": ">= 10 orphan approvals within 5 min",
+  "legit_rate_per_hour": 27.5,
+  "attack_rate_per_minute": 35.4,
+  "false_positives_r1": 0
+}

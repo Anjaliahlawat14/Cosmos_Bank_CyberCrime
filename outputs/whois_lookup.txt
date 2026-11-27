@@ -1,0 +1,53 @@
+
+== novapay-systems.example
+  registrar : Trusted Registrar Inc (simulated)
+  created   : 2007-06-20 (age 4010 days)
+  nameserver: ns1.novapay-dns.example
+  registrant: NovaPay Systems (fictional vendor) <domains@novapay-systems.example>
+  abuse     : abuse@novapay-systems.example
+
+== novapay-support.example
+  registrar : NameBargain Ltd (simulated)
+  created   : 2018-06-01 (age 11 days)
+  nameserver: ns1.shadowdns.example, ns2.shadowdns.example
+  registrant: REDACTED FOR PRIVACY (proxy) <reg-4c1e@privacy-mail.example>
+  abuse     : abuse@namebargain.example
+   ! contains brand keyword on a domain the brand does not own
+   ! newly registered (11 days old)
+   ! registrant hidden behind privacy proxy
+
+== novapay-systerns.example
+  registrar : NameBargain Ltd (simulated)
+  created   : 2018-05-29 (age 14 days)
+  nameserver: ns1.shadowdns.example, ns2.shadowdns.example
+  registrant: REDACTED FOR PRIVACY (proxy) <reg-4c1e@privacy-mail.example>
+  abuse     : abuse@namebargain.example
+   ! edit distance 2 from novapay-systems.example
+   ! contains brand keyword on a domain the brand does not own
+   ! newly registered (14 days old)
+   ! registrant hidden behind privacy proxy
+
+== update-novapay.example
+  registrar : NameBargain Ltd (simulated)
+  created   : 2018-06-03 (age 9 days)
+  nameserver: ns1.shadowdns.example, ns2.shadowdns.example
+  registrant: REDACTED FOR PRIVACY (proxy) <reg-4c1e@privacy-mail.example>
+  abuse     : abuse@namebargain.example
+   ! contains brand keyword on a domain the brand does not own
+   ! newly registered (9 days old)
+   ! registrant hidden behind privacy proxy
+
+[PIVOT] shared nameserver ('ns1.shadowdns.example', 'ns2.shadowdns.example'):
+   novapay-support.example
+   novapay-systerns.example
+   update-novapay.example
+
+[PIVOT] shared registrant e-mail reg-4c1e@privacy-mail.example:
+   novapay-support.example
+   novapay-systerns.example
+   update-novapay.example
+
+[PIVOT] shared registrar NameBargain Ltd (simulated):
+   novapay-support.example
+   novapay-systerns.example
+   update-novapay.example

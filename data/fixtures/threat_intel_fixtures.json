@@ -1,0 +1,75 @@
+{
+  "_note": "SIMULATED reputation data shaped like AbuseIPDB / VirusTotal output",
+  "ips": {
+    "203.0.113.77": {
+      "abuse_confidence": 97,
+      "reports": 312,
+      "asn": "AS64500",
+      "isp": "BulletProofHost (sim)",
+      "country": "XX",
+      "usage": "Data Center",
+      "categories": [
+        "Phishing",
+        "Email Spam"
+      ]
+    },
+    "203.0.113.45": {
+      "abuse_confidence": 88,
+      "reports": 140,
+      "asn": "AS64501",
+      "isp": "SharedHost Co (sim)",
+      "country": "XX",
+      "usage": "Web Hosting",
+      "categories": [
+        "Phishing",
+        "Compromised host"
+      ]
+    },
+    "198.51.100.200": {
+      "abuse_confidence": 71,
+      "reports": 55,
+      "asn": "AS64502",
+      "isp": "CloudRent (sim)",
+      "country": "XX",
+      "usage": "Data Center",
+      "categories": [
+        "Email Spam"
+      ]
+    },
+    "198.51.100.23": {
+      "abuse_confidence": 94,
+      "reports": 201,
+      "asn": "AS64500",
+      "isp": "BulletProofHost (sim)",
+      "country": "XX",
+      "usage": "Data Center",
+      "categories": [
+        "Malware C2"
+      ]
+    }
+  },
+  "domains": {
+    "novapay-support.example": {
+      "vt_malicious": 13,
+      "vt_total": 67,
+      "tags": [
+        "phishing"
+      ]
+    },
+    "novapay-systerns.example": {
+      "vt_malicious": 8,
+      "vt_total": 67,
+      "tags": [
+        "phishing",
+        "typosquat"
+      ]
+    },
+    "update-novapay.example": {
+      "vt_malicious": 16,
+      "vt_total": 67,
+      "tags": [
+        "c2"
+      ]
+    }
+  }
+}

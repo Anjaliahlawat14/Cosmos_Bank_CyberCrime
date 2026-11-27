@@ -1,0 +1,26 @@
+Return-Path: <cio@cosmosbank.example>
+Received: from unknown (HELO cosmosbank.example) ([203.0.113.77]) by
+ mx.cosmosbank.example (Postfix) with SMTP id C0FFEE77 for
+ <it-admin@cosmosbank.example>; Thu, 21 Jun 2018 14:14:05 +0530
+Authentication-Results: mx.cosmosbank.example; spf=fail
+ smtp.mailfrom=cosmosbank.example; dkim=none; dmarc=fail (p=none)
+ header.from=cosmosbank.example
+X-Spam-Status: No, score=0.9 (DMARC policy is monitor-only for this domain)
+From: "Chief Information Officer" <cio@cosmosbank.example>
+To: it-admin@cosmosbank.example
+Subject: Quick request: install vendor remote support tool today
+Message-ID: <spoof-cio-001@cosmosbank.example>
+X-Mailer: swaks v20190914.0
+Date: Thu, 21 Jun 2018 14:13:56 +0530
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Please install the vendor remote support tool from the link below on the swit=
+ch
+admin server before 5 pm today and send me the session password. This is urge=
+nt.
+
+https://novapay-support.example/remote/setup.msi
+
+CIO Office

@@ -1,0 +1,141 @@
+[
+  {
+    "file": "data/emails/sample1_vendor_advisory_phish.eml",
+    "from": "NovaPay Systems Support <security-advisory@novapay-support.example>",
+    "from_domain": "novapay-support.example",
+    "return_path_domain": "mailer-hub.example",
+    "reply_to_domain": "mail-box.example",
+    "subject": " URGENT: Switch security advisory - verify admin credentials within 24 hours",
+    "authentication": {
+      "spf": "pass",
+      "dkim": "none",
+      "dmarc": "fail"
+    },
+    "relay_chain": [
+      {
+        "hop": 1,
+        "ips": [
+          "10.4.4.9"
+        ],
+        "ip_class": [
+          "private (RFC 1918) - origin hidden behind NAT"
+        ]
+      },
+      {
+        "hop": 2,
+        "ips": [
+          "203.0.113.77"
+        ],
+        "ip_class": [
+          "simulation (RFC 5737 documentation range)"
+        ]
+      }
+    ],
+    "urls_defanged": [
+      "hxxps://novapay-support[.]example/portal/login?ref=4471"
+    ],
+    "attachments": [],
+    "risk_score": 130,
+    "verdict": "MALICIOUS",
+    "findings": [
+      "[+10] DKIM none",
+      "[+20] DMARC fail",
+      "[+10] Return-Path domain (mailer-hub.example) differs from From domain (novapay-support.example)",
+      "[+15] Reply-To domain (mail-box.example) differs from From domain (novapay-support.example)",
+      "[+25] Sender domain shares brand keyword with novapay-systems.example",
+      "[+10] Brand name in display name but sender domain is not the brand's",
+      "[+10] Brand-like host not owned by brand: novapay-support[.]example",
+      "[+15] Urgency/pressure language: immediately, suspend, urgent, within 24 hours",
+      "[+15] Requests sensitive credentials (password/credentials/OTP)"
+    ]
+  },
+  {
+    "file": "data/emails/sample2_patch_macro_attachment.eml",
+    "from": "NovaPay Systems Service Desk <ops@novapay-systerns.example>",
+    "from_domain": "novapay-systerns.example",
+    "return_path_domain": "novapay-systerns.example",
+    "reply_to_domain": "",
+    "subject": " Patch instructions for ATM switch release - macro-enabled checklist attached",
+    "authentication": {
+      "spf": "pass",
+      "dkim": "pass",
+      "dmarc": "pass"
+    },
+    "relay_chain": [
+      {
+        "hop": 1,
+        "ips": [
+          "203.0.113.45"
+        ],
+        "ip_class": [
+          "simulation (RFC 5737 documentation range)"
+        ]
+      },
+      {
+        "hop": 2,
+        "ips": [
+          "198.51.100.200"
+        ],
+        "ip_class": [
+          "simulation (RFC 5737 documentation range)"
+        ]
+      }
+    ],
+    "urls_defanged": [],
+    "attachments": [
+      {
+        "filename": "ATM_Switch_Patch_Checklist.docm",
+        "bytes": 74,
+        "sha256": "dc1c0c1caceb7a87b14fc8419cb78ae57ebcd47dd32bac8366a0e8ed4f9c86fb",
+        "content_type": "application/vnd.ms-word.document.macroenabled.12"
+      }
+    ],
+    "risk_score": 60,
+    "verdict": "MALICIOUS",
+    "findings": [
+      "[+25] Lookalike of novapay-systems.example (edit distance 2)",
+      "[+10] Brand name in display name but sender domain is not the brand's",
+      "[+25] Macro-capable/executable attachment: ATM_Switch_Patch_Checklist.docm"
+    ]
+  },
+  {
+    "file": "data/emails/sample3_exact_domain_cio_spoof.eml",
+    "from": "Chief Information Officer <cio@cosmosbank.example>",
+    "from_domain": "cosmosbank.example",
+    "return_path_domain": "cosmosbank.example",
+    "reply_to_domain": "",
+    "subject": "Quick request: install vendor remote support tool today",
+    "authentication": {
+      "spf": "fail",
+      "dkim": "none",
+      "dmarc": "fail"
+    },
+    "relay_chain": [
+      {
+        "hop": 1,
+        "ips": [
+          "203.0.113.77"
+        ],
+        "ip_class": [
+          "simulation (RFC 5737 documentation range)"
+        ]
+      }
+    ],
+    "urls_defanged": [
+      "hxxps://novapay-support[.]example/remote/setup[.]msi"
+    ],
+    "attachments": [],
+    "risk_score": 90,
+    "verdict": "MALICIOUS",
+    "findings": [
+      "[+15] SPF fail",
+      "[+10] DKIM none",
+      "[+20] DMARC fail",
+      "[+10] Brand-like host not owned by brand: novapay-support[.]example",
+      "[+10] Urgency/pressure language: today, urgent",
+      "[+15] Requests sensitive credentials (password/credentials/OTP)",
+      "[+10] Asks target to install remote-access software",
+      "[info] Gateway delivered the message despite DMARC failure (domain policy is monitor-only)"
+    ]
+  }
+]

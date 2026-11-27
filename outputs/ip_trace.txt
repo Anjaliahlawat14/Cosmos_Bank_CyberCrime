@@ -1,0 +1,5 @@
+IP              CLASS                                         ABUSE%  ASN      ISP                     SEEN IN
+203.0.113.77    simulation (RFC 5737 documentation range)     97      AS64500  BulletProofHost (sim)   2 mail(s)
+10.4.4.9        private (RFC 1918) - origin hidden behind NA  -       -        -                       1 mail(s)
+203.0.113.45    simulation (RFC 5737 documentation range)     88      AS64501  SharedHost Co (sim)     1 mail(s)
+198.51.100.200  simulation (RFC 5737 documentation range)     71      AS64502  CloudRent (sim)         1 mail(s)

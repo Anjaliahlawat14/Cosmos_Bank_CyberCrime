@@ -1,0 +1,3 @@
+[+] 21 IOCs written to data/malware/iocs.json and iocs.csv
+    {'sha256': 5, 'filepath': 4, 'registry': 1, 'mutex': 1, 'url': 2, 'domain': 3, 'ip': 4, 'user_agent': 1}
+[+] 10 ATT&CK techniques mapped

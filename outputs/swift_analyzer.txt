@@ -1,0 +1,25 @@
+Baseline (29 msgs, 8 beneficiaries, 3 corridors): mean USD 40,759, sd 40,117, max USD 120,000
+
+TIME                      REF             USD  BENEFICIARY / FLAGS
+2018-08-13T13:43:20+05:30 REF9000     700,000  ALM TRADING LIMITED (named in media reports)
+                                              - beneficiary not seen in the 6-week baseline
+                                              - amount USD 700,000 above baseline maximum (z=16.4)
+                                              - maker and checker are the same operator (four-eyes control defeated)
+                                              - new corridor (HK) never used in baseline
+2018-08-13T13:47:20+05:30 REF9001     650,000  ALM TRADING LIMITED (named in media reports)
+                                              - beneficiary not seen in the 6-week baseline
+                                              - amount USD 650,000 above baseline maximum (z=15.2)
+                                              - maker and checker are the same operator (four-eyes control defeated)
+                                              - new corridor (HK) never used in baseline
+2018-08-13T13:56:20+05:30 REF9002     650,000  ALM TRADING LIMITED (named in media reports)
+                                              - beneficiary not seen in the 6-week baseline
+                                              - amount USD 650,000 above baseline maximum (z=15.2)
+                                              - maker and checker are the same operator (four-eyes control defeated)
+                                              - new corridor (HK) never used in baseline
+
+3 messages inside 13 minutes to one new beneficiary: USD 2,000,000 = INR 13.92 crore
+Published: 3 x MT103 = INR 13.92 crore (~USD 2.0 m)  -> reconciles: True
+
+RECOVERY (published): INR 5.72 crore of INR 13.92 crore = 41% frozen with Hong Kong police help
+Recall playbook: (1) MT192/MT199 recall to the beneficiary bank within hours; (2) police-to-police freeze request;
+(3) FIR + SWIFT message copies as evidence; (4) court order for repatriation.

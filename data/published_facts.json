@@ -1,0 +1,16 @@
+{
+  "_note": "Facts reported in public sources about the real Cosmos Bank attack (Pune, August 2018). Source ids refer to analysis/SOURCES.md. Where sources disagree, the range is recorded.",
+  "total_stolen_inr_crore": {"value": 94.42, "sources": ["S2", "S5"]},
+  "atm_overseas_inr_crore": {"value": 78.0, "txns": 12000, "network": "Visa", "sources": ["S2", "S3", "S6"]},
+  "atm_domestic_inr_crore": {"value": 2.5, "txns": 2849, "network": "RuPay", "sources": ["S2", "S3"]},
+  "atm_total_inr_million": {"value": 805, "txns": 14849, "countries": 28, "sources": ["S6"]},
+  "swift_inr_crore": {"value": 13.92, "usd_approx_million": 2.0, "messages": 3, "type": "MT103", "beneficiary_as_named_in_media": "ALM Trading Limited at Hang Seng Bank, Hong Kong", "sources": ["S2", "S3", "S6", "S8"]},
+  "recovered_inr_crore": {"value": 5.72, "sources": ["S11", "S13"]},
+  "cashout_window_ist": {"date": "2018-08-11", "from": "15:00", "to": "22:00", "sources": ["S18"]},
+  "swift_date": {"value": "2018-08-13", "sources": ["S6", "S8"]},
+  "fbi_alert_date": {"value": "2018-08-10", "sources": ["S7"]},
+  "cloned_international_cards": {"value": 450, "sources": ["S3"]},
+  "arrested": {"value": 18, "locations": ["Kolhapur", "Ajmer", "Indore", "Mumbai"], "sources": ["S11"]},
+  "convicted": {"value": 11, "sentences": {"4 years": 9, "3 years": 2}, "date": "2023-04-22", "sources": ["S11", "S12"]},
+  "initial_access": {"value": "unconfirmed; spear phishing and/or remote administration/third-party interface suspected", "sources": ["S8", "S9"]}
+}

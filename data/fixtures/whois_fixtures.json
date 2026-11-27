@@ -1,0 +1,84 @@
+{
+  "cosmosbank.example": {
+    "registrar": "Trusted Registrar Inc (simulated)",
+    "created": "2003-02-11",
+    "updated": "2018-01-09",
+    "expires": "2020-02-11",
+    "nameservers": [
+      "ns1.bank-dns.example",
+      "ns2.bank-dns.example"
+    ],
+    "status": "clientTransferProhibited",
+    "registrant": "Bank (simulated)",
+    "registrant_email": "domains@cosmosbank.example",
+    "abuse_contact": "abuse@cosmosbank.example"
+  },
+  "novapay-systems.example": {
+    "registrar": "Trusted Registrar Inc (simulated)",
+    "created": "2007-06-20",
+    "updated": "2018-03-01",
+    "expires": "2020-06-20",
+    "nameservers": [
+      "ns1.novapay-dns.example"
+    ],
+    "status": "clientTransferProhibited",
+    "registrant": "NovaPay Systems (fictional vendor)",
+    "registrant_email": "domains@novapay-systems.example",
+    "abuse_contact": "abuse@novapay-systems.example"
+  },
+  "novapay-support.example": {
+    "registrar": "NameBargain Ltd (simulated)",
+    "created": "2018-06-01",
+    "updated": "2018-06-01",
+    "expires": "2019-06-01",
+    "nameservers": [
+      "ns1.shadowdns.example",
+      "ns2.shadowdns.example"
+    ],
+    "status": "clientTransferProhibited",
+    "registrant": "REDACTED FOR PRIVACY (proxy)",
+    "registrant_email": "reg-4c1e@privacy-mail.example",
+    "abuse_contact": "abuse@namebargain.example"
+  },
+  "novapay-systerns.example": {
+    "registrar": "NameBargain Ltd (simulated)",
+    "created": "2018-05-29",
+    "updated": "2018-05-29",
+    "expires": "2019-05-29",
+    "nameservers": [
+      "ns1.shadowdns.example",
+      "ns2.shadowdns.example"
+    ],
+    "status": "clientTransferProhibited",
+    "registrant": "REDACTED FOR PRIVACY (proxy)",
+    "registrant_email": "reg-4c1e@privacy-mail.example",
+    "abuse_contact": "abuse@namebargain.example"
+  },
+  "update-novapay.example": {
+    "registrar": "NameBargain Ltd (simulated)",
+    "created": "2018-06-03",
+    "updated": "2018-06-03",
+    "expires": "2019-06-03",
+    "nameservers": [
+      "ns1.shadowdns.example",
+      "ns2.shadowdns.example"
+    ],
+    "status": "clientTransferProhibited",
+    "registrant": "REDACTED FOR PRIVACY (proxy)",
+    "registrant_email": "reg-4c1e@privacy-mail.example",
+    "abuse_contact": "abuse@namebargain.example"
+  },
+  "mailer-hub.example": {
+    "registrar": "CheapReg (simulated)",
+    "created": "2018-03-14",
+    "updated": "2018-03-14",
+    "expires": "2019-03-14",
+    "nameservers": [
+      "ns1.cheapdns.example"
+    ],
+    "status": "clientTransferProhibited",
+    "registrant": "REDACTED FOR PRIVACY (proxy)",
+    "registrant_email": "billing@mailer-hub.example",
+    "abuse_contact": "abuse@namebargain.example"
+  }
+}
